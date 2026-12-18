@@ -1,0 +1,252 @@
+.produits{
+    background-color: #EDF2F7;
+    padding: 15px;
+    border-radius: 5px;
+
+}
+ .button1{
+    background-color: #187adc;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+      margin-right: 10px;
+}
+ .button2{ 
+    background-color: #3c4e60;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+   
+   margin-right: 10px;
+}
+ .button3{ 
+    background-color: #0aa41e;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-top: 10px;
+ 
+}
+
+.button1:hover{
+    background-color: #58a4e2;
+}
+.button2:hover{
+    background-color: #2a3949;
+}
+.button3:hover{
+    background-color: #60e772;
+}   
+li{
+    margin-bottom: 10px;
+    list-style-type: none;
+    
+}
+.listepanier{
+        padding: 10px 10px ;
+        background-color: #EDF2F7;
+        width: 200px;
+        border-radius: 5px;
+        box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+        margin-left: 25%;
+   
+}
+h1{
+    text-align: center;
+    color: #37393a;
+    background-color: #EDF2F7;
+    border-radius: 15px;
+    padding: 10px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+}
+.total{
+    text-align: center;
+    font-weight: bold;
+    color: #187adc;
+}
+.vide{
+    text-align: center;
+    color: #187adc;
+    background-color: #EDF2F7;
+    padding: 10px;
+    border-radius: 5px;
+}
+.vide a{
+    color: #303c4b;
+    text-decoration: none;
+
+}
+.vide a:hover{
+    color: #37874e;
+}
+    
+
+.prix{
+    text-align: center;
+    font-weight: bold;
+}
+.nav-link {
+    text-decoration: none;
+    color: #fafbfc;
+    font-weight: bold;
+    font-size: 20px;
+   
+}
+.nav-link:hover {
+     text-decoration: underline; 
+    }
+nav{
+    background-color: #061421;
+    padding: 10px;
+    width: 90%;
+    margin: 0 auto;
+    border-radius: 5px;
+   text-align: center;
+}
+img{
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+.page-produits {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 20px 24px;
+  background: #fff;
+  border: 1px solid #d6e2f0;
+  border-radius: 14px;
+ font-size: 19px;
+}
+
+.page-produits h1 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 14px;
+}
+
+.filtre {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  margin-bottom: 14px;
+  border: 1px solid #d6e2f0;
+  border-radius: 8px;
+  font-size: 19px;
+}
+.filtre:focus {
+  outline: none;
+  border-color: #1a73b8;
+  box-shadow: 0 0 0 3px rgba(26, 115, 184, 0.15);
+}
+
+.listeproduits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+   width: 100%; 
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.carte-produit {
+  background: #f7faff;
+  border: 1px solid #d6e2f0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.carte-produit:hover {
+  box-shadow: 0 4px 12px rgba(26, 115, 184, 0.12);
+ 
+}
+
+.carte-produit a {
+  color: #1a6fb5;
+  text-decoration: none;
+  font-size: 19px;
+}
+.carte-produit a:hover {
+     text-decoration: underline; 
+    }
+
+.carte-produit p {
+  margin: 4px 0 8px;
+  font-size: 15px;
+  color: #1f2937;
+}
+
+.carte-produit button {
+  background: #1a6fb5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 10px;
+ 
+}
+.carte-produit button:hover {
+     background: #155a93;
+     }
+
+
+.navbar {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  padding: 14px 24px;
+  background: #0b1426;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.navbar a.active,.navbar a:hover {
+  color: #5ad1e6;  
+}
+
+.page-profil {
+    width: 45%;
+    margin: 0 auto;
+    padding: 16px 20px 24px;
+    background: #fff;
+    border: 1px solid #d6e2f0;
+    border-radius: 14px;
+     font-size: 19px;
+}
+.email {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 15px;
+  color: #1f2937;
+}
+.role {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 15px;
+  color: #1f2937;
+}
+.button1 {
+  background: #1a6fb5;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-size: 10px;
+ 
+ 
+}
+.button1:hover {
+     background: #155a93;
+     }
