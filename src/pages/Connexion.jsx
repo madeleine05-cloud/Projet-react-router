@@ -21,7 +21,7 @@ export function Connexion() {
     setEnCours(true) 
 
     try {
-      await connecter(email,tel,Pseudo, mdp)
+      await connecter(email, mdp)
       
       navigate(depuis, { replace: true })
     } catch (err) {

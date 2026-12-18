@@ -16,7 +16,7 @@ export function Layout() {
                 <NavLink className="nav-link" to="/produits" style={styleLien}>produits</NavLink>
                 <NavLink className="nav-link" to="/panier" end style={styleLien}>Panier ({nbArticles}) </NavLink>
                 <NavLink className="nav-link" to="/connexion" style={styleLien}>Connexion</NavLink>
-             
+                <NavLink className="nav-link" to="/profil" style={styleLien}>Profil</NavLink>
                 
             </nav>
             <main style={{ padding: '0 20px'}}><Outlet/></main>

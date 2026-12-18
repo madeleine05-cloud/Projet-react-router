@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { useNavigate, } from 'react-router'
 import { useAuth } from '../context/AuthContext'
 
@@ -7,6 +8,7 @@ export function Profil() {
 
   return (
     <div >
+       
         <h1>Mon Profil</h1>
          <article className="page-profil">
         <p className="email">Email : <strong>{utilisateur.email}</strong></p>
@@ -17,6 +19,9 @@ export function Profil() {
         }}>
           Se déconnecter
         </button>
+         <Link className="retour" to="/produits">
+          Retour
+        </Link>
       </article>
     </div>
   )

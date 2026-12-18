@@ -19,7 +19,7 @@ export function AuthProvider({ children }) {
     if (!trouve) {
       throw new Error('Email ou mot de passe incorrect');
     }
-    setUtilisateur({ email: trouve.email,tel: trouve.tel, Pseudo: trouve.Pseudo, role: trouve.role });
+    setUtilisateur({ email: trouve.email, role: trouve.role });
   };
 
   const deconnecter = () => setUtilisateur(null);

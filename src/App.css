@@ -250,3 +250,16 @@ img{
 .button1:hover {
      background: #155a93;
      }
+.retour {
+  text-decoration: none;
+  border: 1px solid #d6e2f0;
+  border-radius: 6px;
+    padding: 5px 10px;
+  margin-left: 20%;
+  margin-top: 14px;
+  font-size: 15px;
+  color: #1f2937;
+}
+.retour:hover {
+     background: #f7faff;
+     }
