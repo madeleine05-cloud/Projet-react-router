@@ -1,3 +1,4 @@
+import { Link } from 'react-router'
 import { useState } from 'react'
 import { useLocation, useNavigate } from 'react-router'
 import { useAuth } from '../context/AuthContext'
@@ -45,11 +46,15 @@ export function Connexion() {
       <div>
         <label>Mot de passe</label>
         <input className="filtre" type="password" value={mdp} onChange={(e) => setMdp(e.target.value)} required />
+        
       </div>
 
       <button className="button3" disabled={enCours}>
         {enCours ? 'Connexion...' : 'Se connecter'}
-      </button>
+      </button><br />
+       <Link className="retour" to="/produits">
+          Retour
+        </Link>
     </form>
   )
 }

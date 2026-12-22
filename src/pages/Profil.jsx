@@ -13,12 +13,12 @@ export function Profil() {
          <article className="page-profil">
         <p className="email">Email : <strong>{utilisateur.email}</strong></p>
         <p className="role">Rôle : <strong>{utilisateur.role}</strong></p>
-        <button className="button1" onClick={() => {
+        <button className="button1Con" onClick={() => {
           deconnecter()
           navigate('/connexion')
         }}>
           Se déconnecter
-        </button>
+        </button><br />
          <Link className="retour" to="/produits">
           Retour
         </Link>
